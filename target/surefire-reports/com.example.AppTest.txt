@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.example.AppTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 153.576 s <<< FAILURE! - in com.example.AppTest
+testOriginAndDestination(com.example.AppTest)  Time elapsed: 25.996 s  <<< FAILURE!
+java.lang.AssertionError: Origin input mismatch. Actual: Hyd expected [true] but found [false]
+	at com.example.AppTest.testOriginAndDestination(AppTest.java:42)
+
